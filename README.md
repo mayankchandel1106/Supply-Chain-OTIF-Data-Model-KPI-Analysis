@@ -45,4 +45,5 @@ The project analyzes **31,729 orders and 57,096 order lines** across March–Aug
 Provides management with a structured view of supply chain performance, helping identify service-level gaps, monitor fulfillment efficiency, evaluate customer performance, and improve delivery reliability.
 
 **Project Domain:** Supply Chain Analytics | Business Intelligence | Operational Performance
-* **Screenshot** :- https://github.com/mayankchandel1106/Supply-Chain-OTIF-Data-Model-KPI-Analysis/blob/main/Supply_chain_analysis_dashboard_screenshot.jpg
+* **Screenshot** :-
+![Power BI Dashboard]()
