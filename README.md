@@ -46,4 +46,4 @@ Provides management with a structured view of supply chain performance, helping 
 
 **Project Domain:** Supply Chain Analytics | Business Intelligence | Operational Performance
 * **Screenshot** :-
-![Power BI Dashboard]()
+![Power BI Dashboard](https://github.com/mayankchandel1106/Supply-Chain-OTIF-Data-Model-KPI-Analysis/blob/main/Supply_chain_analysis_dashboard_screenshot.jpg)
